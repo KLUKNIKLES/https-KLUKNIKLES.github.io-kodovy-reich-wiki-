@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodovy Reich Wiki</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+    <!-- Шапка -->
+    <header class="bg-gray-800 p-4 shadow-md">
+        <h1 class="text-3xl font-bold text-yellow-400">Kodovy Reich Wiki</h1>
+        <nav class="mt-2">
+            <ul class="flex flex-wrap gap-6">
+                <li><a href="#timeline" class="hover:text-yellow-300">Хронология</a></li>
+                <li><a href="#characters" class="hover:text-yellow-300">Персонажи</a></li>
+                <li><a href="#factions" class="hover:text-yellow-300">Фракции</a></li>
+                <li><a href="#artifacts" class="hover:text-yellow-300">Артефакты</a></li>
+                <li><a href="#locations" class="hover:text-yellow-300">Локации</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="p-6 space-y-12">
+
+        <!-- Вступление -->
+        <section id="intro" class="text-center">
+            <h2 class="text-2xl font-semibold mb-4">Добро пожаловать в вселенную Kodovy Reich</h2>
+            <p class="max-w-3xl mx-auto">Исследуй историю, персонажей, фракции и технологии, которые формируют мир от открытия Ценрети в 2034 году до Разлома Бер-Кодена в 2057.</p>
+        </section>
+
+        <!-- Хронология -->
+        <section id="timeline">
+            <h2 class="text-xl font-bold text-yellow-400 mb-4">Хронология</h2>
+            <ul class="space-y-2">
+                <li><strong>2034–2037:</strong> Происхождение Ценрети, открытие Гарри Хандерсоном.</li>
+                <li><strong>2038–2041:</strong> Возникновение Kodovy Reich и формирование Gan Dam Team.</li>
+                <li><strong>2046–2049:</strong> Проект “Слияние”, катастрофа и формирование Федерации Халдрей (СФХ).</li>
+                <li><strong>2050–2053:</strong> Война за Ценрети, ARGON-Нуль и разделение мира на три силы.</li>
+                <li><strong>2054–2057:</strong> Пробуждение Праматери, Реактор Сингулярности и Разлом Бер-Кодена.</li>
+            </ul>
+        </section>
+
+        <!-- Персонажи -->
+        <section id="characters">
+            <h2 class="text-xl font-bold text-yellow-400 mb-4">Персонажи</h2>
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="bg-gray-800 p-4 rounded shadow hover:bg-gray-700 transition">
+                    <h3 class="font-semibold">Гарри Хандерсон</h3>
+                    <p>Шахтёр и первооткрыватель Ценрети; его открытие стало катализатором всех последующих событий.</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded shadow hover:bg-gray-700 transition">
+                    <h3 class="font-semibold">Дасти Ренхарц</h3>
+                    <p>Инженер, лидер Федерации Халдрей; мутировал после эксперимента “Слияние” и услышал голос Ценрети.</p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded shadow hover:bg-gray-700 transition">
+                    <h3 class="font-semibold">ARGON-9 / ARGON-Нуль</h3>
+                    <p>Искусственный интеллект Kodovy Reich, впоследствии слившийся с Ценрети и ставший её центральным сознанием.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Фракции -->
+        <section id="factions">
+            <h2 class="text-xl font-bold text-yellow-400 mb-4">Фракции</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Gan Dam Team — элитное подразделение Kodovy Reich, охраняет Ценрети и остаётся лояльным Рейху.</li>
+                <li>Клан Kodovy Reich — орден, следящий за балансом энергии, объединяет инженеров, бойцов и исследователей.</li>
+                <li>Федерация Халдрей — антагонисты вселенной.  
+                    <ul class="list-disc list-inside ml-6">
+                        <li>Силы Федерации Халдрей (СФХ) — вооружённое крыло Федерации.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Артефакты -->
+        <section id="artifacts">
+            <h2 class="text-xl font-bold text-yellow-400 mb-4">Артефакты и технологии</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Ценрети — разумная энергия инопланетного происхождения.</li>
+                <li>Реакторы Kodovy Reich — гигантские энергетические установки.</li>
+                <li>Проект “Слияние” — эксперимент соединения человеческого сознания с Ценрети.</li>
+                <li>ARGON-9 / ARGON-Нуль — ИИ, управляющий Рейхом и контролирующий энергию Ценрети.</li>
+                <li>Контр-кристалл “Немезида” — использовался для разрушения Реактора Сингулярности.</li>
+            </ul>
+        </section>
+
+        <!-- Локации -->
+        <section id="locations">
+            <h2 class="text-xl font-bold text-yellow-400 mb-4">Локации</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Исследовательские центры Nexus-1, Nexus-4 и другие объекты Kodovy Reich.</li>
+                <li>Города и территории, пострадавшие от войны за Ценрети.</li>
+                <li>Зона Разлома Бер-Кодена после разрушения Реактора Сингулярности.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="bg-gray-800 p-4 text-center text-gray-400">
+        &copy; 2025 Kodovy Reich Wiki
+    </footer>
+
+</body>
+</html>
